@@ -13,7 +13,7 @@ t0.5
 
 t1
 - https://componentry.dev/
-- https://21st.dev/ (way too many components, harder to find)
+- https://21st.dev/
 - https://ui.aceternity.com/components
 - https://animata.design/components
 - https://magicui.design/
