@@ -2,13 +2,11 @@
 
 t0 
 - https://reactbits.dev/
-
-t0.5
 - https://magicui.design/
 - https://animata.design/components
 
 t1
-- https://21st.dev/
+- https://21st.dev/ (way too many components, harder to find)
 - https://ui.aceternity.com/components
 
 t2
